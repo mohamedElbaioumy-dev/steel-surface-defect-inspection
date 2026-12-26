@@ -1,0 +1,81 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.nbconvert.ipynb
+.jupyter/
+jupyter_notebook_config.json
+
+# ---------- Datasets (never commit) ----------
+# data/ holds the dataset; only its README is kept so the folder exists on clone
+data/*
+!data/README.md
+dataset/
+datasets/
+NEU-DET/
+raw/
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# ---------- Model weights (GitHub hard limit is 100 MB per file) ----------
+*.h5
+*.hdf5
+*.keras
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
+*.sav
+saved_models/
+models/*.h5
+checkpoints/
+weights/
+
+# ---------- Generated outputs ----------
+artifacts/
+demo_test_images/
+outputs/
+results/plots/
+*.log
+runs/
+wandb/
+
+# ---------- Secrets / local config ----------
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+token.json
+secrets.yaml
+
+# ---------- OS / editor ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

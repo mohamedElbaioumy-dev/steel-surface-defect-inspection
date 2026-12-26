@@ -1,0 +1,25 @@
+# TensorFlow: the version the reported results were produced with (CPU)
+tensorflow==2.21.0
+
+# Image processing
+opencv-python
+numpy
+pillow
+
+# Data handling
+pandas
+
+# Classical ML path
+scikit-learn
+scikit-image
+joblib
+
+# Figures
+matplotlib
+seaborn
+
+# Notebook
+jupyter
+
+# Desktop dashboard
+customtkinter
